@@ -1,0 +1,87 @@
+/* ============= Variables ============ */
+:root {
+    --main-color: #f7ecde;
+    --main-font: "PT Sans Caption", sans-serif;
+    --secondary-font: "Pacifico", cursive;
+}
+
+/* ============= Section Styles ============ */
+::selection {
+    background-color: #fec260;
+}
+
+body {
+    font-family: var(--main-font);
+    background-color: var(--main-color);
+}
+
+.header h1 {
+    font-family: var(--secondary-font);
+    width: fit-content;
+    margin-bottom: 70px;
+}
+
+.header h1::before {
+    content: "";
+    width: 100%;
+    height: 30%;
+    background-color: #fec260;
+    position: absolute;
+    bottom: 0;
+    z-index: -1;
+    transition: height 200ms;
+}
+
+.header h1:hover::before {
+    height: 60%;
+}
+
+.Bookmark-body h2 {
+    background-image: linear-gradient(to right, #3ca55c, #ccbc07);
+    font-size: 25px;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.content .Bookmark-body {
+    border-top: 1px dashed #000;
+    border-bottom: 1px dashed #000;
+}
+
+.form-control:focus {
+    border-color: #fec260;
+    box-shadow: 0 0 5px .10rem #fec260;
+}
+
+.btn-danger {
+    background-color: #d1512d;
+    margin: 10px auto;
+    text-align: center;
+}
+
+td {
+    padding: 10px 0px;
+}
+
+tr {
+    border-bottom: 1px rgba(0, 0, 0, 0.138) solid;
+}
+
+.btn-visit {
+    background-color: #9eb23b;
+
+}
+
+.btn-delete {
+    background-color: #eb1d36;
+
+}
+
+.btn-visit:hover {
+    background-color: #879832;
+}
+
+.btn-delete:hover {
+    background-color: #d4192f;
+
+}

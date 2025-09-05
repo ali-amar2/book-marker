@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bookmark</title>
+    <meta name="author" content="Ali">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bookmark is a web platform designed to collect, organize, and store links to other websites. 
+        It acts as a personal online library where users can save their favorite websites for easy access later.">
+    <!-- Google Fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+    <!-- Fav Icon  -->
+    <link rel="shortcut icon" href="./Images/Favicon.png">
+    <!-- FontAwesome Library Link  -->
+    <link rel="stylesheet" href="./CSS/all.min.css">
+    <!-- Bootstap Link -->
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="./CSS/main.css">
+</head>
+
+<body class="font-caption ">
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="header col-sm-6 col-md-4 col-lg-3 w-100">
+                    <h1 class="mx-auto display-4 position-relative z-3">Bookmarker</h1>
+                    <div class="content">
+                        <div class="Bookmark-body py-3">
+                            <h2 class="text-center mb-3 fw-bold">
+                                <i class="fa-solid fa-bookmark fs-3"></i>
+                                Bookmark your favorite sites
+                                <i class="fa-solid fa-bookmark fs-3"></i>
+                            </h2>
+                            <form class="d-flex justify-content-center flex-column">
+                                <label class="fs-6 mb-2" for="siteName"><i class="fa-solid fa-book-bookmark pe-2"></i>
+                                    Site Name</label>
+                                <input type="text" class="form-control mb-3" placeholder="Bookmark Name" id="nameInput"
+                                    oninput="validate(nameRegex,nameInput)">
+                                <label class="fs-6 mb-2" for="siteURL"><i class="fa-solid fa-link pe-2"></i> Site
+                                    URL</label>
+                                <input type="url" class="form-control mb-3" placeholder="Website URL" id="urlInput"
+                                    oninput="validate(urlRegex,urlInput)">
+                                <button class="btn btn-danger py-2 px-5 text-center" id="submitBtn" type="button"
+                                    onclick="addWebsite()">Submit</button>
+                            </form>
+                        </div>
+                        <table class="bg-white w-100 my-4">
+                            <thead>
+                                <tr>
+                                    <th class="p-2">Index</th>
+                                    <th class="p-2">Website Name</th>
+                                    <th class="p-2">Visit</th>
+                                    <th class="p-2">Delete</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tableBody" class="py-3">
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="./javaScript/index.js"></script>
+</body>
+
+</html>
